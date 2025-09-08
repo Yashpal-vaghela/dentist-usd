@@ -1,0 +1,1 @@
+from advancedentalexport.wsgi import application
